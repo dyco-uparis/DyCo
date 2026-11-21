@@ -48,9 +48,9 @@ Nous espérons vous voir nombreuses et nombreux à cet événement !
 | Horaire | Intervention de | Sujet |
 |---|---|---|
 | 09h25 | **Patrick Brocorens** (chimiste, ASPO France) | Sous la surface des chiffres : anatomie de l'épuisement des hydrocarbures |
-| | **Florian Vidal** (politiste, École de guerre) | Contraintes géopolitiques : le retour des empires |
+| | **Florian Vidal** (politiste, École de guerre) | Le Grand Basculement : le nouveau surgissement impérial face aux contraintes planétaires |
 | | **Éric Herbert & Petros Chatzimpiros** (LIED, UPCité) | Chapitre 1 de Rupture de Stock : transition |
-| | **Nadia Maïzi** (ingénieure mathématicienne, Mines Paris, CMA) | Contraintes des modélisations |
+| | **Nadia Maïzi** (ingénieure mathématicienne, MINES Paris PSL, autrice principale du 6e rapport du GIEC, directrice de The Transition Institute 1.5 (TTI.5)) | L’électrification, nouvel espace de rivalités |
 | 11h00 | | Pause |
 | 11h20 |   | Table ronde animée par **Ludo Torbey** ([Osons causer](https://lnkd.in/eWTNd8W7)) |
 | 12h30 | | 🍽️ Déjeuner buffet sur place |
@@ -60,8 +60,8 @@ Nous espérons vous voir nombreuses et nombreux à cet événement !
 | Horaire | Intervention de | Sujet |
 |---|---|---|
 | 14h00 | **Gilles Ramstein** (paleoclimatologue, CEA, LSCE) | Une transition sous contrainte climatique |
-| | **Yanis Chaigneau** (Ministère de la transition) | Stratégies pour gouverner la transition |
-| | **Gaël Giraud** (économiste CNRS, LIED) | Une trajectoire net zéro soutenable pour la France et l'Europe|
+| | **Yanis Chaigneau** (Ministère de la transition) | Stratégie nationale bas-carbone et planification sous contrainte |
+| | **Gaël Giraud** (économiste CNRS, LIED) | Net zéro : la transition ne se finance pas seule, la solidarité la rend soutenable|
 | | **Cyprien Drommi, Joseph Le Bihan, Thomas Lapi** | Chapitre 2-4 de Rupture de Stock : prospective |
 | 15h30 | | Pause |
 | 15h50 |  | Table ronde animée par **Marina Julienne** (Journal du CNRS) | 
