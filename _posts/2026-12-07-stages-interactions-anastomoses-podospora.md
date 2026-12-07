@@ -15,20 +15,16 @@ We offer two complementary internships on the self-interactions of the mycelial 
 <table>
 <tr>
 <td valign="top">
-
-**— LIED —**<br>
-*Université Paris Cité*<br>
-*6<sup>e</sup> étage, bât. Lamarck*<br>
-*35 rue H. Brion, 75013 Paris*
-
+<b>— LIED —</b><br>
+<i>Université Paris Cité</i><br>
+<i>6<sup>e</sup> étage, bât. Lamarck</i><br>
+<i>35 rue H. Brion, 75013 Paris</i>
 </td>
 <td valign="top">
-
-**Contacts:**<br>
-[eric.herbert@u-pariscite.fr](mailto:eric.herbert@u-pariscite.fr)<br>
-[mathieu.riviere@u-pariscite.fr](mailto:mathieu.riviere@u-pariscite.fr)<br>
-[milica.tomasevic@polytechnique.edu](mailto:milica.tomasevic@polytechnique.edu)
-
+<b>Contacts:</b><br>
+<a href="mailto:eric.herbert@u-pariscite.fr">eric.herbert@u-pariscite.fr</a><br>
+<a href="mailto:mathieu.riviere@u-pariscite.fr">mathieu.riviere@u-pariscite.fr</a><br>
+<a href="mailto:milica.tomasevic@polytechnique.edu">milica.tomasevic@polytechnique.edu</a>
 </td>
 </tr>
 </table>
@@ -96,26 +92,22 @@ M2 in applied mathematics, physics or quantitative biology. The topic requires b
 <table>
 <tr>
 <td valign="top">
-
-**— LIED —**<br>
-*Université Paris Cité*<br>
-*6<sup>e</sup> étage, bât. Lamarck*<br>
-*35 rue H. Brion, 75013 Paris*
-
+<b>— LIED —</b><br>
+<i>Université Paris Cité</i><br>
+<i>6<sup>e</sup> étage, bât. Lamarck</i><br>
+<i>35 rue H. Brion, 75013 Paris</i>
 </td>
 <td valign="top">
-
-**Contacts:**<br>
-[eric.herbert@u-pariscite.fr](mailto:eric.herbert@u-pariscite.fr)<br>
-[mathieu.riviere@u-pariscite.fr](mailto:mathieu.riviere@u-pariscite.fr)
-
+<b>Contacts:</b><br>
+<a href="mailto:eric.herbert@u-pariscite.fr">eric.herbert@u-pariscite.fr</a><br>
+<a href="mailto:mathieu.riviere@u-pariscite.fr">mathieu.riviere@u-pariscite.fr</a>
 </td>
 </tr>
 </table>
 
 ![Microfluidic device forcing hyphal crossings](/images/fig2_microfluidic.png){: width="500px"}
 
-**Figure 2:** Microfluidic device designed to force encounters between a growing apex and a target hypha.
+**Figure 2:** Microfluidic device designed to drive apical growth.
 
 ### Context
 
