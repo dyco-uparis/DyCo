@@ -100,7 +100,8 @@ M2 in applied mathematics, physics or quantitative biology. The topic requires b
 <td valign="top">
 <b>Contacts:</b><br>
 <a href="mailto:eric.herbert@u-pariscite.fr">eric.herbert@u-pariscite.fr</a><br>
-<a href="mailto:mathieu.riviere@u-pariscite.fr">mathieu.riviere@u-pariscite.fr</a>
+<a href="mailto:mathieu.riviere@u-pariscite.fr">mathieu.riviere@u-pariscite.fr</a><br>
+<a href="mailto:florence.leclerc@u-pariscite.fr">florence.leclerc@u-pariscite.fr</a>
 </td>
 </tr>
 </table>
