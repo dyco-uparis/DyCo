@@ -22,6 +22,7 @@ title: ANR_NEMATIC
 - [Publications](#pubs)
 - [PhD thesis](#thesis)
 
+This page resume the work of the [NEMATIC](https://doi.org/10.67599/ANR-21-CE45-0010) project.
 
 # Project <a name="project"></a>
 How fungi or plants invade a medium, how diseases spread over a population, how communication
